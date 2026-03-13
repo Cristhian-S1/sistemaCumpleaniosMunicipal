@@ -1,0 +1,530 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Montserrat:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      /* Estilos responsive para móviles */
+      @media only screen and (max-width: 600px) {
+        .container-table {
+          max-width: 100% !important;
+        }
+
+        .side-balloon {
+          display: none !important;
+        }
+
+        .card-container {
+          width: 100% !important;
+          padding: 0 10px !important;
+        }
+
+        .card-table {
+          max-width: 100% !important;
+        }
+
+        .header-balloon {
+          display: none !important;
+        }
+
+        .header-title {
+          width: 100% !important;
+          padding: 35px 20px !important;
+        }
+
+        .main-title {
+          font-size: 28px !important;
+          letter-spacing: 0.5px !important;
+          line-height: 1.3 !important;
+        }
+
+        .content-padding {
+          padding: 30px 25px !important;
+        }
+
+        .two-column-table {
+          display: block !important;
+        }
+
+        .image-column,
+        .text-column {
+          display: block !important;
+          width: 100% !important;
+          padding: 0 !important;
+        }
+
+        .image-column {
+          margin-bottom: 25px !important;
+        }
+
+        .text-border {
+          border-left: none !important;
+          border-top: 3px solid #ffc107 !important;
+          padding-left: 0 !important;
+          padding-top: 20px !important;
+        }
+
+        .mobile-text {
+          font-size: 15px !important;
+          line-height: 1.7 !important;
+          text-align: left !important;
+        }
+
+        .mobile-text strong {
+          font-size: 16px !important;
+        }
+
+        .footer-padding {
+          padding: 25px 20px !important;
+        }
+
+        .footer-text {
+          font-size: 15px !important;
+        }
+
+        .signature-section {
+          padding: 35px 0 0 0 !important;
+        }
+
+        .signature-intro {
+          font-size: 16px !important;
+          margin: 0 0 8px 0 !important;
+        }
+
+        .signature-text {
+          font-size: 17px !important;
+          line-height: 1.4 !important;
+        }
+
+        .logo-footer {
+          padding: 25px 20px !important;
+          text-align: center !important;
+        }
+
+        .logo-footer img {
+          width: 100% !important;
+          max-width: 280px !important;
+          height: auto !important;
+        }
+
+        .logo-separator {
+          display: none !important;
+        }
+      }
+    </style>
+  </head>
+  <body
+    style="
+      margin: 0;
+      padding: 0;
+      font-family: &quot;Montserrat&quot;, &quot;Segoe UI&quot;, sans-serif;
+      background: linear-gradient(135deg, #ffffff 0%, #fdfdfd 100%);
+    "
+  >
+    <table width="100%" cellpadding="0" cellspacing="0">
+      <tr>
+        <td align="center" style="padding: 40px 10px">
+          <!-- Contenedor con globos laterales -->
+          <table
+            width="100%"
+            style="max-width: 1600px"
+            class="container-table"
+            cellpadding="0"
+            cellspacing="0"
+          >
+            <tr>
+              <!-- Globo izquierdo (fondo) - Se oculta en móvil -->
+              <td
+                width="12%"
+                align="center"
+                valign="middle"
+                style="padding-top: 30px; padding-right: 30px"
+                class="side-balloon"
+              >
+                <img
+                  src="cid:globos_gif"
+                  alt="Globos decorativos"
+                  style="
+                    width: 100%;
+                    max-width: 400px;
+                    margin-left: 10px;
+                    height: auto;
+                    border: none;
+                    border-radius: 35%;
+                    box-shadow: 2px 2px 8px rgba(0, 0, 0, 0.3);
+                  "
+                />
+              </td>
+
+              <td width="3%" class="side-balloon"></td>
+
+              <!-- Tarjeta central -->
+              <td
+                width="70%"
+                align="center"
+                valign="middle"
+                style="vertical-align: top"
+                class="card-container"
+              >
+                <table
+                  width="100%"
+                  style="max-width: 900px"
+                  class="card-table"
+                  cellpadding="0"
+                  cellspacing="0"
+                >
+                  <tr>
+                    <td
+                      style="
+                        background-color: white;
+                        border-radius: 20px;
+                        box-shadow: 0 15px 50px rgba(0, 0, 0, 0.3);
+                        overflow: hidden;
+                      "
+                    >
+                      <!-- Header elegante con globos -->
+                      <table width="100%" cellpadding="0" cellspacing="0">
+                        <tr>
+                          <td
+                            style="
+                              background: linear-gradient(
+                                135deg,
+                                #06048c 0%,
+                                #0a06b8 100%
+                              );
+                              padding: 50px 20px;
+                              text-align: center;
+                              position: relative;
+                              border-bottom: 4px solid #ffc107;
+                            "
+                          >
+                            <table width="100%" cellpadding="0" cellspacing="0">
+                              <tr>
+                                <!-- Globo izquierdo del header - Se oculta en móvil -->
+                                <td
+                                  width="15%"
+                                  style="
+                                    vertical-align: middle;
+                                    text-align: center;
+                                  "
+                                  class="header-balloon"
+                                >
+                                  <img
+                                    src="cid:globos_gif"
+                                    style="
+                                      width: 100%;
+                                      max-width: 120px;
+                                      height: auto;
+                                      border: none;
+                                      border-radius: 35%;
+                                      box-shadow: 2px 2px 8px rgba(0, 0, 0, 0.3);
+                                    "
+                                    alt="Globos"
+                                  />
+                                </td>
+
+                                <!-- Título central -->
+                                <td
+                                  width="70%"
+                                  style="
+                                    vertical-align: middle;
+                                    text-align: center;
+                                  "
+                                  class="header-title"
+                                >
+                                  <h1
+                                    style="
+                                      color: #ffc107;
+                                      font-size: 52px;
+                                      margin: 0 0 15px 0;
+                                      font-weight: 700;
+                                      text-shadow: 3px 3px 6px
+                                        rgba(0, 0, 0, 0.5);
+                                      font-family:
+                                        &quot;Playfair Display&quot;, Georgia,
+                                        serif;
+                                      letter-spacing: 2px;
+                                    "
+                                    class="main-title"
+                                  >
+                                    ¡Feliz Cumpleaños {{nombre}}!
+                                  </h1>
+                                  <div
+                                    style="
+                                      width: 80px;
+                                      height: 4px;
+                                      background: #ffc107;
+                                      margin: 0 auto;
+                                      border-radius: 2px;
+                                    "
+                                  ></div>
+                                </td>
+
+                                <!-- Globo derecho del header - Se oculta en móvil -->
+                                <td
+                                  width="15%"
+                                  style="
+                                    vertical-align: middle;
+                                    text-align: center;
+                                  "
+                                  class="header-balloon"
+                                >
+                                  <img
+                                    src="cid:globos_gif"
+                                    style="
+                                      width: 100%;
+                                      max-width: 120px;
+                                      height: auto;
+                                      border: none;
+                                      border-radius: 35%;
+                                      box-shadow: 2px 2px 8px rgba(0, 0, 0, 0.3);
+                                    "
+                                    alt="Globos"
+                                  />
+                                </td>
+                              </tr>
+                            </table>
+                          </td>
+                        </tr>
+                      </table>
+
+                      <!-- Contenido en dos columnas -->
+                      <table width="100%" cellpadding="0" cellspacing="0">
+                        <tr>
+                          <td
+                            style="
+                              padding: 50px 40px 30px 40px;
+                              background: #ffffff;
+                            "
+                            class="content-padding"
+                          >
+                            <table
+                              width="100%"
+                              cellpadding="0"
+                              cellspacing="0"
+                              class="two-column-table"
+                            >
+                              <tr>
+                                <!-- Columna izquierda: Imagen -->
+                                <td
+                                  width="45%"
+                                  style="
+                                    vertical-align: top;
+                                    padding-right: 30px;
+                                  "
+                                  class="image-column"
+                                >
+                                  <img
+                                    src="cid:imagen_cumple"
+                                    style="
+                                      width: 100%;
+                                      height: auto;
+                                      border-radius: 15px;
+                                      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+                                    "
+                                    alt="Feliz Cumpleaños"
+                                  />
+                                </td>
+
+                                <!-- Columna derecha: Texto -->
+                                <td
+                                  width="55%"
+                                  style="vertical-align: top"
+                                  class="text-column"
+                                >
+                                  <div
+                                    style="
+                                      border-left: 3px solid #ffc107;
+                                      padding-left: 20px;
+                                    "
+                                    class="text-border"
+                                  >
+                                    <p
+                                      style="
+                                        color: #06048c;
+                                        font-size: 19px;
+                                        line-height: 1.8;
+                                        margin: 0 0 25px 0;
+
+                                        font-family:
+                                          &quot;Montserrat&quot;, sans-serif;
+                                        font-weight: 400;
+                                      "
+                                      class="mobile-text"
+                                    >
+                                      En este día tan especial,
+                                      <strong
+                                        style="color: #ffc107; font-size: 19px"
+                                        >¡Celebramos tu cumpleaños!</strong
+                                      >
+                                      Queremos expresar nuestro más sincero
+                                      reconocimiento por tu dedicación y
+                                      compromiso. Esperamos que este nuevo año
+                                      de vida esté lleno de salud, éxito
+                                      profesional y satisfacciones personales.
+                                    </p>
+
+                                    <p
+                                      style="
+                                        color: #06048c;
+                                        font-size: 19px;
+                                        line-height: 1.8;
+                                        margin: 0;
+
+                                        font-family:
+                                          &quot;Montserrat&quot;, sans-serif;
+                                        font-weight: 400;
+                                      "
+                                      class="mobile-text"
+                                    >
+                                      Te deseamos un día memorable junto a tus
+                                      seres queridos y que todos tus proyectos y
+                                      metas se cumplan en este nuevo año de
+                                      vida.
+                                    </p>
+                                  </div>
+                                </td>
+                              </tr>
+                            </table>
+
+                            <!-- Atentamente -->
+                            <table width="100%" cellpadding="0" cellspacing="0">
+                              <tr>
+                                <td
+                                  style="
+                                    padding: 40px 0 0 0;
+                                    text-align: center;
+                                  "
+                                  class="signature-section"
+                                >
+                                  <p
+                                    style="
+                                      color: #06048c;
+                                      font-size: 19px;
+                                      margin: 0 0 10px 0;
+                                      font-family:
+                                        &quot;Montserrat&quot;, sans-serif;
+                                      font-weight: 400;
+                                    "
+                                    class="signature-intro"
+                                  >
+                                    Con nuestros mejores deseos,
+                                  </p>
+                                  <p
+                                    style="
+                                      color: #ffc107;
+                                      font-size: 22px;
+                                      margin: 0;
+                                      font-weight: 700;
+                                      font-family:
+                                        &quot;Playfair Display&quot;, Georgia,
+                                        serif;
+                                      letter-spacing: 1px;
+                                    "
+                                    class="signature-text"
+                                  >
+                                    Directorio de Bienestar Institucional I.M.A.
+                                  </p>
+                                </td>
+                              </tr>
+                            </table>
+                          </td>
+                        </tr>
+                      </table>
+
+                      <!-- Footer con fecha -->
+                      <table width="100%" cellpadding="0" cellspacing="0">
+                        <tr>
+                          <td
+                            style="
+                              background: linear-gradient(
+                                135deg,
+                                #06048c 0%,
+                                #0a06b8 100%
+                              );
+                              padding: 30px 40px;
+                              text-align: center;
+                              border-top: 4px solid #ffc107;
+                            "
+                            class="footer-padding"
+                          >
+                            <p
+                              style="
+                                color: #ffc107;
+                                font-size: 19px;
+                                margin: 0;
+                                font-family: &quot;Montserrat&quot;, sans-serif;
+                                font-weight: 600;
+                                letter-spacing: 1px;
+                                text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.3);
+                              "
+                              class="footer-text"
+                            >
+                              {{fecha_actual}}
+                            </p>
+                          </td>
+                        </tr>
+                      </table>
+                    </td>
+                  </tr>
+                </table>
+              </td>
+
+              <td width="3%" class="side-balloon"></td>
+
+              <!-- Globo derecho (fondo) - Se oculta en móvil -->
+              <td
+                width="12%"
+                align="center"
+                valign="middle"
+                style="padding-top: 30px; padding-left: 30px"
+                class="side-balloon"
+              >
+                <img
+                  src="cid:globos_gif"
+                  alt="Globos decorativos"
+                  style="
+                    width: 100%;
+                    max-width: 400px;
+                    height: auto;
+                    border: none;
+                    border-radius: 35%;
+                    box-shadow: 2px 2px 8px rgba(0, 0, 0, 0.3);
+                  "
+                />
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+    </table>
+
+    <!-- Logo responsive -->
+    <table width="100%" cellpadding="0" cellspacing="0">
+      <tr>
+        <td
+          style="padding: 30px 40px; background: #ffffff; text-align: left"
+          class="logo-footer"
+        >
+          <p
+            style="margin: 0 0 15px 0; color: #999; font-size: 14px"
+            class="logo-separator"
+          >
+            --
+          </p>
+          <img
+            src="cid:logo_municipalidad"
+            alt="Municipalidad de Arica"
+            width="420"
+            height="215"
+            style="max-width: 100%; height: auto"
+          />
+        </td>
+      </tr>
+    </table>
+  </body>
+</html>
